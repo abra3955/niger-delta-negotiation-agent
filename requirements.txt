@@ -1,0 +1,9 @@
+autogen-agentchat>=0.2.0
+autogen-ext>=0.2.0
+openai>=1.0.0
+pydantic>=2.0.0
+rich>=13.0.0
+python-dotenv>=1.0.0
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+loguru>=0.7.0
